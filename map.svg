@@ -1,0 +1,12 @@
+<svg xmlns="http://www.w3.org/2000/svg" viewBox="0 0 800 500" role="img" aria-label="Fictional city map">
+  <rect width="800" height="500" fill="#e8f2f5"/>
+  <g fill="none" stroke="#c5d8de" stroke-width="2" opacity=".9">
+    <path d="M-20 80 C140 20 240 170 390 70 S650 20 820 120"/><path d="M-20 180 C140 120 230 270 380 180 S650 130 820 230"/>
+    <path d="M-20 300 C130 230 250 390 400 280 S650 240 820 340"/><path d="M-20 420 C120 350 260 490 430 390 S650 360 820 460"/>
+    <path d="M100 -20 C40 120 210 160 130 300 S170 440 90 520"/><path d="M280 -20 C220 120 390 170 300 310 S350 440 270 520"/>
+    <path d="M500 -20 C430 120 610 170 520 300 S580 440 490 520"/><path d="M700 -20 C630 130 790 170 700 320 S760 440 680 520"/>
+  </g>
+  <g fill="none" stroke="#9bbcc7" stroke-width="8" opacity=".9"><path d="M-20 390 C150 330 230 450 360 350 S590 240 820 300"/><path d="M420 -20 C370 130 480 180 430 310 S500 430 460 520"/></g>
+  <g fill="#b9e3ca" stroke="#8cc5a1"><ellipse cx="170" cy="120" rx="48" ry="25"/><ellipse cx="620" cy="100" rx="55" ry="28"/><ellipse cx="650" cy="390" rx="60" ry="30"/><ellipse cx="220" cy="390" rx="42" ry="24"/></g>
+  <g fill="#526d78" font-family="Arial, sans-serif" font-size="15" font-weight="bold"><text x="45" y="55">NOVA CITY</text><text x="570" y="205">SKYLINE DISTRICT</text><text x="80" y="270">RIVER QUARTER</text><text x="530" y="455">GARDEN LOOP</text></g>
+</svg>

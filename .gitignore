@@ -1,0 +1,13 @@
+__pycache__/
+*.py[cod]
+.venv/
+venv/
+env/
+*.zip
+*.doc
+*.docx
+*.pdf
+*.log
+.DS_Store
+.vscode/
+screenshots/*.tmp
