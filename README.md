@@ -4,7 +4,7 @@ An interactive, browser-based demonstration of a genetic algorithm for finding s
 
 ## Interactive web demo
 
-Live demo: [https://fasiihhh.github.io/ai-drone-delivery-optimizer/](https://fasiihhh.github.io/ai-drone-delivery-optimizer/) *(pending deployment)*
+Live demo: [https://fasiihhh.github.io/ai-drone-delivery-optimizer/](https://fasiihhh.github.io/ai-drone-delivery-optimizer/) 
 
 The web application is self-contained and uses relative assets, so it can be hosted directly from the repository root with GitHub Pages. It does not require a Python backend.
 
